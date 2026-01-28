@@ -100,9 +100,41 @@
 //     }
 
 
-var userNumber = +prompt("Enter a number to check if it is even or odd:");
-    if (userNumber % 2 === 0) {
-        alert(userNumber + " is an even number");
+
+// var userNumber = +prompt("Enter a number to check if it is even or odd:");
+//     if (userNumber % 2 === 0) {
+//         alert(userNumber + " is an even number");
+//     } else {
+//         alert(userNumber + " is an odd number");
+//     }
+
+
+
+// var userTemperature = +prompt("Enter the temperature:");
+//     if (userTemperature > 40) {
+//         alert("It is too hot outside.");
+//     } else if (userTemperature > 30) {
+//         alert("The weather today is normal.");
+//     } else if (userTemperature > 20) {
+//         alert("Today's weather is cool.");
+//     } else if (userTemperature > 10) {
+//         alert("OMG! Today's weather is so cool.");
+//     }
+
+
+
+var character1 = 123;
+var character2 = 289;
+var result = character1 + character2;
+var userGuess = +prompt("Guess the result of " + character1 + " + " + character2 + ":");{
+    if (userGuess === result) {
+        alert("Correct! You guessed the right answer.");
     } else {
-        alert(userNumber + " is an odd number");
+        alert("Incorrect. The correct answer is " + result + ".");
     }
+}
+
+
+
+
+
