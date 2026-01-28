@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Malik Sami - Professional Certification</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <h2>Malik Sami</h2>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#certificates">Certificates</a></li>
+                <li><a href="#register">Register</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h1>Professional Job Certification</h1>
+                <p>Get certified and advance your career with Malik Sami's professional training programs</p>
+                <button class="cta-btn" onclick="scrollToRegister()">Get Certified Now</button>
+            </div>
+        </section>
+
+        <section id="about" class="about">
+            <div class="container">
+                <h2>About Our Certification</h2>
+                <p>We provide industry-recognized certifications that help professionals advance their careers and validate their skills in the modern workplace.</p>
+            </div>
+        </section>
+
+        <section id="certificates" class="certificates">
+            <div class="container">
+                <h2>Available Certificates</h2>
+                <div class="cert-grid">
+                    <div class="cert-card">
+                        <h3>Web Development</h3>
+                        <p>HTML, CSS, JavaScript certification</p>
+                    </div>
+                    <div class="cert-card">
+                        <h3>Digital Marketing</h3>
+                        <p>SEO, Social Media, Analytics</p>
+                    </div>
+                    <div class="cert-card">
+                        <h3>Data Analysis</h3>
+                        <p>Excel, SQL, Python basics</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="register" class="register">
+            <div class="container">
+                <h2>Register for Certification</h2>
+                <form id="registrationForm" class="reg-form">
+                    <input type="text" id="fullName" placeholder="Full Name" required>
+                    <input type="email" id="email" placeholder="Email Address" required>
+                    <input type="tel" id="phone" placeholder="Phone Number" required>
+                    <select id="certificate" required>
+                        <option value="">Select Certificate</option>
+                        <option value="web-dev">Web Development</option>
+                        <option value="digital-marketing">Digital Marketing</option>
+                        <option value="data-analysis">Data Analysis</option>
+                    </select>
+                    <button type="submit">Register Now</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Malik Sami. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
